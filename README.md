@@ -6,7 +6,7 @@ chat gratis, menulis isi dari pengalaman sendiri, merapikan di Google Docs,
 membuat sampul Canva gratis, mengekspor PDF, sampai membagikan/menjualnya
 lewat tautan Drive, katalog WhatsApp Business, dan marketplace produk digital.
 
-Video: (menyusul)
+Video: https://youtu.be/v4zfWV2Alvs
 
 ## Isi repo
 - `PANDUAN.md` — panduan lengkap bab demi bab
